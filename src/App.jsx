@@ -1,11 +1,12 @@
 import React from 'react'
 import Navbar from "./components/navbar";
 import Footer from "./components/footer";
-
+import Hero from "./Hero";  
 function App() {
   return (
     <div>
       <Navbar />
+      <Hero />
       <Footer />
     </div>
   )
