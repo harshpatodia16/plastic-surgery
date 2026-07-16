@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+
+:root {
+    /* --- The Revive Color Palette --- */
+    --primary-rose: #a66a74;
+    /* Dusty rose used for active links, icons, and buttons */
+    --primary-hover: #8f545d;
+    /* Slightly deeper shade for hover states */
+    --bg-topbar: #f9f5f4;
+    /* Soft, warm cream for the utility bar */
+    --bg-navbar: #ffffff;
+    /* Clean white for the main navigation */
+    --text-dark: #3a3335;
+    /* Deep charcoal-brown for headings and main text */
+    --text-muted: #736b6e;
+    /* Medium warm-gray for icons and secondary text */
+    --border-light: #efeae6;
+    /* Soft warm border line color */
+
+    /* --- Typography --- */
+    --font-serif: 'Playfair Display', serif;
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+}
+
+.site-header {
+    width: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--bg-navbar);
+}
+
+/* --- Top Utility Bar --- */
+.top-bar {
+    background-color: var(--bg-topbar);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 8%;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-light);
+    letter-spacing: 0.01em;
+}
+
+.top-left,
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-item .icon {
+    width: 14px;
+    height: 14px;
+    color: var(--primary-rose);
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.social-icon {
+    width: 15px;
+    height: 15px;
+    color: var(--text-muted);
+    transition: color 0.25s ease;
+}
+
+.social-icon:hover {
+    color: var(--primary-rose);
+}
+
+.divider {
+    color: #ded7d4;
+    font-weight: 300;
+}
+
+/* Rounded, elegant call-to-action button */
+.btn-top-book {
+    background-color: var(--primary-rose);
+    color: #ffffff;
+    padding: 8px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+    transition: background-color 0.25s ease;
+}
+
+.btn-top-book:hover {
+    background-color: var(--primary-hover);
+}
+
+/* --- Main Navigation Bar --- */
+.navbar {
+    background-color: var(--bg-navbar);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+}
+
+/* Logo Section */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-icon {
+    height: 48px;
+    width: auto;
+}
+
+.logo-path-fade {
+    opacity: 0.4;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-title {
+    font-family: var(--font-serif);
+    font-size: 1.9rem;
+    color: var(--text-dark);
+    line-height: 0.95;
+    font-weight: 400;
+}
+
+.logo-subtitle {
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+/* Desktop Navigation Menu */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 28px;
+}
+
+.nav-link {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 0;
+    position: relative;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link {
+    color: var(--primary-rose);
+}
+
+/* Precise bottom indicator line beneath the active menu item */
+.nav-item.active .nav-link::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    background-color: var(--primary-rose);
+}
+
+.dropdown-arrow {
+    width: 12px;
+    height: 12px;
+    opacity: 0.8;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+}
+
+.search-icon {
+    width: 18px;
+    height: 18px;
+    color: var(--text-dark);
+    transition: color 0.25s ease;
+}
+
+.search-btn:hover .search-icon {
+    color: var(--primary-rose);
+}
+
+/* --- Mobile Menu Panel & Responsiveness --- */
+.mobile-controls {
+    display: none;
+    align-items: center;
+    gap: 16px;
+}
+
+.menu-toggle-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+}
+
+.mobile-menu-panel {
+    display: none;
+    padding: 15px 8%;
+    background-color: var(--bg-navbar);
+    border-top: 1px solid var(--border-light);
+}
+
+.mobile-nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mobile-nav-link {
+    background: none;
+    border: none;
+    width: 100%;
+    text-align: left;
+    font-family: inherit;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: var(--text-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    text-decoration: none;
+}
+
+.mobile-nav-link.active {
+    color: var(--primary-rose);
+}
+
+/* --- Breakpoints --- */
+@media (max-width: 1024px) {
+    .nav-menu {
+        display: none;
+    }
+
+    .mobile-controls {
+        display: flex;
+    }
+}
+
+@media (max-width: 640px) {
+    .top-left {
+        display: none;
+    }
+
+    .top-bar {
+        justify-content: center;
+    }
+}

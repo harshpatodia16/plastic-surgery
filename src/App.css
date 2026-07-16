@@ -1,0 +1,27 @@
+:root {
+    --primary: #B47B83;
+    --primary-hover: #9D656D;
+
+    --secondary: #F8F1F2;
+    --background: #FCF8F6;
+    --white: #FFFFFF;
+
+    --heading: #2D2D2D;
+    --text: #6B6B6B;
+
+    --border: #EAEAEA;
+
+    --success: #8FAF9B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
