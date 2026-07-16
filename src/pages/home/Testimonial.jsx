@@ -7,7 +7,7 @@ const testimonials = [
     location: "Delhi",
     image: "https://randomuser.me/api/portraits/men/32.jpg",
     review:
-      "Our trip was perfectly planned. The hotels, transport, and sightseeing were excellent.",
+    "From the very first consultation, I felt comfortable and well-informed. The surgeon listened to my concerns and delivered results that exceeded my expectations. I feel more confident than ever!",
     rating: "★★★★★",
   },
   {
@@ -16,7 +16,7 @@ const testimonials = [
     location: "Mumbai",
     image: "https://randomuser.me/api/portraits/women/44.jpg",
     review:
-      "Amazing experience! Everything was well organized and the support team was very helpful.",
+      "The entire team was professional, caring, and supportive throughout my journey. My recovery was smooth, and the results look completely natural. I couldn't be happier.",
     rating: "★★★★★",
   },
   {
@@ -25,7 +25,7 @@ const testimonials = [
     location: "Jaipur",
     image: "https://randomuser.me/api/portraits/men/55.jpg",
     review:
-      "Affordable packages and excellent service. I would definitely book again.",
+      "I was nervous before my procedure, but the staff made me feel at ease. The attention to detail and personalized care were outstanding. Highly recommended!",
     rating: "★★★★★",
   },
 ];
@@ -34,8 +34,8 @@ function Testimonial() {
   return (
     <section className="testimonial-section">
       <div className="testimonial-heading">
-        <h2>What Our Travelers Say</h2>
-        <p>Read reviews from our happy customers.</p>
+        <h2>What Our Patients Say</h2>
+        <p>Read reviews from our happy patients.</p>
       </div>
 
       <div className="testimonial-container">
